@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Investor - kembangin</title>
+    <link rel="stylesheet" href="css/profil-investor.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="logo-section">
+            <img src="images/logo.png" alt="Logo Kembangin" class="logo-img">
+            <span class="logo-text">Profil</span>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-item">Beranda</a>
+            <a href="#" class="nav-item">Influencer</a>
+            <a href="#" class="nav-item">UMKM</a>
+            <a href="#" class="nav-item">Investasi</a>
+            <a href="#" class="nav-item active">Profil</a>
+            <div class="search-box">
+            <input type="text" placeholder="Search in site" />
+            <span>🔍</span>
+          </div>
+        </nav>
+    </div>
+
+    <div class="container">
+        <div class="profile-section">
+            <div class="profile-image">
+                <img src="images/profile-photo.png" alt="Bruce Wayne">
+            </div>
+            <div class="profile-info">
+                <h1 class="profile-name">Bruce Wayne</h1>
+                <p class="profile-email">bruce.wayne@gmail.com</p>
+                <p class="profile-phone">+6281239829790</p>
+                <button class="edit-button">Edit profil</button>
+            </div>
+            <div class="description-box">
+                <p>Seorang konsultan keuangan yang tertarik mendukung pertumbuhan UMKM lokal melalui investasi berdampak sosial, membina percaya bahwa bisnis kecil adalah tulang punggung ekonomi Indonesia, dan melalui <strong>KEMBANGIN</strong> ia ingin membantu UMKM mencapai potensi terbaiknya.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Daftar UMKM yang Didanai</h2>
+
+        <button class="view-all-button">Lihat Semua UMKM</button>
+
+        <div class="umkm-card-container">
+            <div class="umkm-card">
+                <div class="card-badge">Lihat Profil</div>
+                <div class="card-image">
+                    <img src="images/product-image.png" alt="Produk Pisang">
+                </div>
+                <div class="card-footer">
+                    <div class="card-label">Slik Rahmalia</div>
+                    <div class="card-title">Kripik Pisang</div>
+                </div>
+            </div>
+
+           <div class="chart-container">
+                <h3 class="chart-title">Perkembangan Penjualan</h3>
+                <canvas id="salesChart"></canvas>
+            </div>
+        </div>
+
+        <div class="footer-tabs">
+            <a href="#" class="footer-tab">Kebijakan Privasi</a>
+            <a href="#" class="footer-tab">Syarat dan Ketentuan</a>
+            <a href="#" class="footer-tab">Bantuan</a>
+        </div>
+    </div>
+    <script>
+        const ctx = document.getElementById('salesChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+            labels: ['Januari', 'Februari', 'Maret', 'April', 'Mei'],
+            datasets: [{
+                label: 'Penjualan',
+                data: [350, 500, 1000, 1500, 2000],
+                backgroundColor: '#7D4EFF',
+                borderRadius: 8,
+                barThickness: 45
+            }]
+            },
+            options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { display: false },
+                title: {
+                display: false
+                }
+            },
+            scales: {
+                y: {
+                beginAtZero: true,
+                grid: {
+                    color: '#e5e5e5',
+                    drawBorder: false
+                },
+                ticks: {
+                    color: '#444',
+                    font: { size: 12 }
+                }
+                },
+                x: {
+                grid: {
+                    display: false
+                },
+                ticks: {
+                    color: '#444',
+                    font: { size: 12 }
+                }
+                }
+            }
+            }
+        });
+    </script>
+
+</body>
+</html>

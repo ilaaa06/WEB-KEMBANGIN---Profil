@@ -1,0 +1,316 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .header {
+            background: white;
+            padding: 15px 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-section {
+        display: flex;
+        align-items: center;  /* sejajarkan vertikal */
+        gap: 8px;             /* jarak antara logo dan teks */
+        }
+
+        .logo-img {
+        width: 30px;          /* ukuran logo — bisa diubah ke 28–35px sesuai selera */
+        height: 30px;
+        object-fit: contain;  /* biar tidak gepeng */
+        }
+
+        .logo {
+            width: 35px;
+            height: 35px;
+            background: #6C26D9;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .logo-text {
+            font-weight: 600;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-item {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-item.active {
+            color: #6C26D9;
+            border-bottom: 2px solid #6C26D9;
+            padding-bottom: 3px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .profile-section {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #ddd;
+            overflow: hidden;
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-info {
+            flex: 1;
+        }
+
+        .profile-name {
+            font-size: 28px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .profile-email {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+
+        .profile-phone {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .edit-button {
+            background: #6C26D9;
+            color: white;
+            border: none;
+            padding: 12px 40px;
+            border-radius: 25px;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .description-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-left: auto;
+            max-width: 450px;
+        }
+
+        .description-box p {
+            color: #333;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .section-title {
+            color: #6C26D9;
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .umkm-card-container {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .umkm-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .card-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #6C26D9;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 500;
+            z-index: 1;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 280px;
+            background: linear-gradient(135deg, #FFD700 0%, #FFF59D 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .card-image img {
+            width: 120%;
+            height: 150%;
+            object-fit: contain;
+        }
+
+        .card-footer {
+            background: #6C26D9;
+            color: white;
+            padding: 15px;
+        }
+
+        .card-label {
+            font-size: 11px;
+            opacity: 0.9;
+            margin-bottom: 3px;
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .chart-container {
+        background: white;
+        padding: 25px 40px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        height: 320px;
+        }
+
+        .chart-title {
+        text-align: center;
+        font-size: 18px;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 15px;
+        }
+
+    /* Wadah keseluruhan grafik */
+    .chart {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+    height: 250px; /* tinggi area grafik */
+    padding: 0 20px;
+    border-left: 1px solid #ddd;  /* garis sumbu Y */
+    border-bottom: 1px solid #ddd; /* garis sumbu X */
+    }
+
+    /* Garis bantu horizontal (grid) */
+    .chart::before,
+    .chart::after,
+    .chart div::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #eee;
+    }
+
+    .chart::before { top: 25%; }
+    .chart::after { top: 50%; }
+    .chart div::before { top: 75%; }
+
+    /* Bar */
+    .chart-bar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .bar {
+    width: 40px;
+    background: #7B4AED;
+    border-radius: 6px 6px 0 0;
+    transition: 0.3s;
+    }
+
+    .bar:hover {
+    opacity: 0.85;
+    transform: scaleY(1.05);
+    }
+
+    /* Label bulan */
+    .bar-label {
+    color: #555;
+    font-size: 13px;
+    margin-top: 10px;
+    text-align: center;
+    }
+
+
+        .footer-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 50px;
+            padding: 30px 0;
+        }
+
+        .footer-tab {
+            color: #6C26D9;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .view-all-button {
+            background: #6C26D9;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+    
